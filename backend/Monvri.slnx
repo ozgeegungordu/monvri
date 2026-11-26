@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Monvri.API/Monvri.API.csproj" />
+  <Project Path="Monvri.Application/Monvri.Application.csproj" />
+  <Project Path="Monvri.Domain/Monvri.Domain.csproj" />
+  <Project Path="Monvri.Infrastructure/Monvri.Infrastructure.csproj" />
+  <Project Path="Monvri.Tests/Monvri.Tests.csproj" />
+</Solution>
